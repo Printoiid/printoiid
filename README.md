@@ -31,5 +31,5 @@ I'm mostly involved with PowerShell and GoLang to generate tooling with the goal
 <br>
 
 <div align="center">
-    <img src="./assets/keyboard.jpg" alt="keyboard" width="300">
+    <img src="./assets/keyboard.jpg" alt="keyboard" width="400">
 </div>
