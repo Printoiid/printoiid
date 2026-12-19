@@ -6,7 +6,7 @@
 </div>
 
 <div align="center">
-I'm mostly involved with PowerShell and GoLang to generate tooling with the goal of increasing efficiency. I have a slight obsession with configuring my QMK keyboard (<a href="">GitLab</a>|<a href="">GitHub</a>) and my Neovim setup (<a href="https://gitlab.com/printoiid/dotfiles-ansible/-/tree/main/ansible/playbooks/roles/neovim/config?ref_type=heads">GitLab</a>|<a href="https://github.com/Printoiid/dotfiles-ansible/tree/main/ansible/playbooks/roles/neovim/config">GitHub)</a> On the side, I enjoy 3D modeling/printing, as well as Roguelike and RTS games.
+I'm mostly involved with PowerShell and GoLang to generate tooling with the goal of increasing efficiency. I have a slight obsession with configuring my QMK keyboard (<a href="https://github.com/Printoiid/qmk_firmware/blob/master/keyboards/sofle_choc/keymaps/lizardbutt/keymap.c">GitHub</a>) and my Neovim setup (<a href="https://gitlab.com/printoiid/dotfiles-ansible/-/tree/main/ansible/playbooks/roles/neovim/config?ref_type=heads">GitLab</a>|<a href="https://github.com/Printoiid/dotfiles-ansible/tree/main/ansible/playbooks/roles/neovim/config">GitHub)</a> On the side, I enjoy 3D modeling/printing, as well as Roguelike and RTS games.
 </div>
 
 <br>
