@@ -12,7 +12,7 @@ I'm mostly involved with PowerShell and GoLang to generate tooling with the goal
 <br>
 
 <div align="center">
-    <img src="./assets/mdr.gif" alt="MDR" style="width:200px;">
+    <img src="./assets/mdr.gif" alt="MDR" width="200" >
 </div>
 
 <br>
