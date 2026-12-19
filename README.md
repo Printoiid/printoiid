@@ -2,7 +2,7 @@
     <h1 style="font-size: 30px">A logical problem solver at his core.</h1>
 </div>
 <div align="center">
-    <img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/b0bb4a11-8b64-4e19-99fe-c7d21c5f5227"/>
+    <img src="./assets/securityplus.png" alt="security plus badge" width="110" height="110" />
 </div>
 
 <div align="center">
