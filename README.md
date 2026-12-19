@@ -12,7 +12,7 @@ I'm mostly involved with PowerShell and GoLang to generate tooling with the goal
 <br>
 
 <div align="center">
-    <img src="./assets/mdr.gif" alt="MDR" width="200" >
+    <img src="./assets/mdr.gif" alt="MDR" width="300" >
 </div>
 
 <br>
@@ -31,5 +31,5 @@ I'm mostly involved with PowerShell and GoLang to generate tooling with the goal
 <br>
 
 <div align="center">
-    <img src="./assets/keyboard.jpg" alt="keyboard" style="width:200px;">
+    <img src="./assets/keyboard.jpg" alt="keyboard" width="300">
 </div>
